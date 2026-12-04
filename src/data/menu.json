@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "id": "tradicionais",
+      "name": "Tradicionais",
+      "pizzas": [
+        {
+          "id": "margherita",
+          "name": "Margherita",
+          "ingredients": "Molho de tomate, mussarela, tomate fatiado, manjericão fresco e azeite",
+          "image": "/images/margherita.webp",
+          "badges": ["mais-pedida", "vegetariana"],
+          "prices": { "pequena": 32.9, "media": 44.9, "grande": 54.9, "familia": 68.9 }
+        },
+        {
+          "id": "calabresa",
+          "name": "Calabresa",
+          "ingredients": "Molho de tomate, mussarela, calabresa fatiada, cebola e azeitonas",
+          "image": "/images/calabresa.webp",
+          "badges": ["mais-pedida"],
+          "prices": { "pequena": 33.9, "media": 46.9, "grande": 56.9, "familia": 70.9 }
+        },
+        {
+          "id": "portuguesa",
+          "name": "Portuguesa",
+          "ingredients": "Molho de tomate, mussarela, presunto, ovos, cebola, ervilha e azeitonas",
+          "image": "/images/portuguesa.webp",
+          "badges": [],
+          "prices": { "pequena": 35.9, "media": 48.9, "grande": 58.9, "familia": 72.9 }
+        }
+      ]
+    },
+    {
+      "id": "especiais",
+      "name": "Especiais",
+      "pizzas": [
+        {
+          "id": "quatro-queijos",
+          "name": "Quatro Queijos",
+          "ingredients": "Mussarela, provolone, gorgonzola, parmesão e orégano",
+          "image": "/images/quatro-queijos.webp",
+          "badges": ["mais-pedida", "vegetariana"],
+          "prices": { "pequena": 38.9, "media": 52.9, "grande": 63.9, "familia": 78.9 }
+        },
+        {
+          "id": "pepperoni-picante",
+          "name": "Pepperoni Picante",
+          "ingredients": "Molho de tomate, mussarela, pepperoni, pimenta calabresa e mel picante",
+          "image": "/images/pepperoni-picante.webp",
+          "badges": ["picante", "nova"],
+          "prices": { "pequena": 39.9, "media": 54.9, "grande": 65.9, "familia": null }
+        },
+        {
+          "id": "frango-catupiry",
+          "name": "Frango com Catupiry",
+          "ingredients": "Molho de tomate, mussarela, frango desfiado, catupiry e milho",
+          "image": "/images/frango-catupiry.webp",
+          "badges": [],
+          "prices": { "pequena": 37.9, "media": 51.9, "grande": 62.9, "familia": 76.9 }
+        }
+      ]
+    },
+    {
+      "id": "doces",
+      "name": "Doces",
+      "pizzas": [
+        {
+          "id": "chocolate-morango",
+          "name": "Chocolate com Morango",
+          "ingredients": "Chocolate ao leite derretido, morangos frescos e leite condensado",
+          "image": "/images/chocolate-morango.webp",
+          "badges": ["mais-pedida", "vegetariana"],
+          "prices": { "pequena": 34.9, "media": 45.9, "grande": 55.9, "familia": null }
+        },
+        {
+          "id": "banana-canela",
+          "name": "Banana com Canela",
+          "ingredients": "Mussarela, banana fatiada, açúcar, canela e leite condensado",
+          "image": "/images/banana-canela.webp",
+          "badges": ["vegetariana"],
+          "prices": { "pequena": 31.9, "media": 42.9, "grande": 52.9, "familia": null }
+        }
+      ]
+    },
+    {
+      "id": "vegetarianas",
+      "name": "Vegetarianas",
+      "pizzas": [
+        {
+          "id": "vegetariana-completa",
+          "name": "Vegetariana Completa",
+          "ingredients": "Molho de tomate, mussarela, brócolis, champignon, pimentão, milho e tomate",
+          "image": "/images/vegetariana-completa.webp",
+          "badges": ["vegetariana"],
+          "prices": { "pequena": 36.9, "media": 49.9, "grande": 59.9, "familia": 73.9 }
+        },
+        {
+          "id": "rucula-tomate-seco",
+          "name": "Rúcula com Tomate Seco",
+          "ingredients": "Mussarela, rúcula fresca, tomate seco e lascas de parmesão",
+          "image": "/images/rucula-tomate-seco.webp",
+          "badges": ["vegetariana", "nova"],
+          "prices": { "pequena": 37.9, "media": 51.9, "grande": 61.9, "familia": 75.9 }
+        }
+      ]
+    }
+  ]
+}

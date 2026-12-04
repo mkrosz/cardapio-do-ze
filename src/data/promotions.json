@@ -1,0 +1,34 @@
+[
+  {
+    "id": "combo-familia",
+    "title": "Combo Família",
+    "description": "1 pizza família de Calabresa + 1 pizza média de Mussarela + refrigerante 2L.",
+    "price": 89.9,
+    "originalPrice": 109.9,
+    "active": true
+  },
+  {
+    "id": "combo-casal",
+    "title": "Combo Casal",
+    "description": "1 pizza grande de sua escolha (Tradicional) + 2 refrigerantes lata.",
+    "price": 59.9,
+    "originalPrice": 72.9,
+    "active": true
+  },
+  {
+    "id": "doce-de-brinde",
+    "title": "Pizza Doce de Brinde",
+    "description": "Na compra de 2 pizzas grandes, ganhe uma pizza doce pequena.",
+    "price": 99.9,
+    "originalPrice": null,
+    "active": true
+  },
+  {
+    "id": "terca-em-dobro",
+    "title": "Terça em Dobro",
+    "description": "Pizza média tradicional em dobro às terças-feiras. Promoção encerrada.",
+    "price": 49.9,
+    "originalPrice": 79.8,
+    "active": false
+  }
+]

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#b3261e" />
+    <title>Cardápio do Zé | Pizzaria com entrega e pedido por WhatsApp</title>
+    <meta
+      name="description"
+      content="Veja o cardápio de pizzas do Zé: tradicionais, especiais, doces e vegetarianas. Confira preços, promoções e peça pelo WhatsApp."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Cardápio do Zé | Pizzaria" />
+    <meta
+      property="og:description"
+      content="Pizzas tradicionais, especiais, doces e vegetarianas. Peça pelo WhatsApp."
+    />
+    <meta property="og:image" content="/images/hero.webp" />
+
+    <!-- Dados estruturados schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Cardápio do Zé",
+        "servesCuisine": "Pizza",
+        "image": "/images/hero.webp",
+        "description": "Pizzaria com cardápio de pizzas tradicionais, especiais, doces e vegetarianas, com pedido pelo WhatsApp.",
+        "priceRange": "$$",
+        "acceptsReservations": false
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
